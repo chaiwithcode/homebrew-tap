@@ -1,6 +1,6 @@
 cask "chaiwithcode-loom" do
-  version "2.4.1"
-  sha256 "fc69d612c6232d13a5bdc24981f64564b40ba8e00f357820367e98cb68e29440"
+  version "2.5.0"
+  sha256 "e04bb6103a2809826cdbe509a05fe5b6cd5bef7ebbb7cd52c05e19548d9e7b50"
 
   url "https://github.com/chaiwithcode/Loom/releases/download/v#{version}/Loom-#{version}-macOS.zip"
   name "Loom"
